@@ -1,3 +1,5 @@
+# Author: 小小西兰花
+# Free LUT collection: https://luts.loc.cc
 # Kodak Portra 400 v2 look for Apple Log 2 (fixed base: black 0.065 -> Portra 0.081)
 # Input: Apple Log 2 (Apple Wide Gamut, D65), full range [0, 1]
 # Output: BT.709 / Gamma 2.2, display-ready
