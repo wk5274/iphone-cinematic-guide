@@ -1,6 +1,6 @@
 # LUT 清单：9 个 Apple Log 2 专用 LUT
 
-全部免费，全部只适用于 **Apple Log 2** 素材（iPhone 15 Pro 及之后机型 + Blackmagic Cam 等 App 拍摄）。输出 Rec.709，33³ `.cube` 格式，可直接导入 Blackmagic Cam 做监看，也可在 DaVinci Resolve / Premiere Pro / Final Cut Pro 里套用。
+全部免费，全部只适用于 **Apple Log 2** 素材（iPhone 15 Pro 及之后机型（含 18 Pro，同为 Apple Log 2） + Blackmagic Cam 等 App 拍摄）。输出 Rec.709，33³ `.cube` 格式，可直接导入 Blackmagic Cam 做监看，也可在 DaVinci Resolve / Premiere Pro / Final Cut Pro 里套用。
 
 > ⚠️ 别用在一代 Apple Log 或普通（SDR）视频上，会偏色、会发灰。先确认你的素材是 Apple Log 2，再套 LUT。
 
@@ -65,3 +65,7 @@ WarmVintage 的黑位 0.081 是故意抬的——褪色胶片本来就是黑不�
 ## 许可
 
 这 9 个 LUT 全部免费，遵循 CC BY-NC-SA 4.0：可以免费使用、分享，须署名 Kai；**禁止商用**，禁止拿去售卖、打包进付费产品或付费 LUT 包；改了再分享必须用同样的许可。全文见仓库根目录的 [LICENSE](../LICENSE)。
+
+## 完整全集领取
+
+这里 9 个是精选版。完整 LUT 全集免费分享：百度网盘 https://pan.baidu.com/s/1biNNhLNX-I_f6oAaVjOkqA?pwd=8888（提取码 `8888`）、PikPak https://mypikpak.com/s/VOq4QiQsvxYnCIEOGr6PMPhdo2 ，展示页 https://luts.loc.cc 。

@@ -8,6 +8,38 @@ Shooting Log isn't about looking professional — it's about using the full dyna
 
 [中文版 / Chinese version](README.md)
 
+## Get the Full LUT Collection (Free)
+
+The 9 LUTs in this repo are a curated selection. The full collection (more scenes, more looks, updated regularly) is shared free — pick either channel:
+
+- **Baidu Netdisk**: [https://pan.baidu.com/s/1biNNhLNX-I_f6oAaVjOkqA?pwd=8888](https://pan.baidu.com/s/1biNNhLNX-I_f6oAaVjOkqA?pwd=8888) (extraction code `8888`)
+- **PikPak**: [https://mypikpak.com/s/VOq4QiQsvxYnCIEOGr6PMPhdo2](https://mypikpak.com/s/VOq4QiQsvxYnCIEOGr6PMPhdo2)
+- **LUT showcase**: [https://luts.loc.cc](https://luts.loc.cc)
+
+Import into Blackmagic Cam for monitoring / direct-out (33-point).
+
+## Real Footage Frames (actual Apple Log 2 clips)
+
+Three comparisons from real Apple Log 2 footage: Log frame on the left, this repo's LUT applied with ffmpeg on the right. Not simulated frames.
+
+**Portra 400 v2 · Rice-field road**
+
+| Apple Log 2 real frame | Portra 400 v2 |
+|---|---|
+| ![Rice-field Log frame](examples/realframes/real_ricefield_log.jpg) | ![Rice-field Portra v2](examples/realframes/real_ricefield_portra-v2.jpg) |
+
+**Gold v2 · Train interior**
+
+| Apple Log 2 real frame | Gold v2 |
+|---|---|
+| ![Train Log frame](examples/realframes/real_train_log.jpg) | ![Train Gold v2](examples/realframes/real_train_gold-v2.jpg) |
+
+**Teal & Orange · Dusk gas station**
+
+| Apple Log 2 real frame | Teal & Orange |
+|---|---|
+| ![Gas station Log frame](examples/realframes/real_eneos_log.jpg) | ![Gas station Teal Orange](examples/realframes/real_eneos_teal-orange.jpg) |
+
 ## Before & After: Log vs Graded
 
 Four comparisons below. Left is the flat, gray simulated Apple Log 2 frame; right is the same frame with a LUT applied. The base images are four real photos (free license from Pexels), converted to Log 2 with the Apple Log curve and graded with ffmpeg — not iPhone footage, but demonstration frames that show each LUT's character. Full method: [examples/README.md](examples/README.md).
@@ -93,8 +125,8 @@ Seven guides, in order, take you from setup to finished film. (Guides are in Chi
 
 ## Compatibility
 
-- **Phones**: iPhone 15 Pro / 15 Pro Max and later (16 Pro, 17 Pro). Non-Pro models can't shoot Log.
-- **Camera apps**: Blackmagic Cam (recommended — free, full manual, monitoring LUTs), or the stock Camera app in ProRes Log mode.
+- **Phones**: iPhone 15 Pro / 15 Pro Max and later (16 Pro, 17 Pro, 18 Pro — the 18 Pro records the same Apple Log 2 format, so these LUTs work directly). Non-Pro models can't shoot Log.
+- **Camera apps**: Blackmagic Cam 3.3–3.5 (recommended; the main interface is consistent across these versions, so the guide steps apply) — free, full manual, monitoring LUTs), or the stock Camera app in ProRes Log mode.
 - **Editing apps**: DaVinci Resolve (free version is enough), Premiere Pro, Final Cut Pro, DaVinci Resolve for iPad, LumaFusion.
 - **Footage**: Apple Log 2 only. First-gen Apple Log, regular SDR video, and Android Log formats won't work correctly.
 
@@ -112,8 +144,8 @@ Attribution: credit Kai and link back to this repo. Full text: [LICENSE](LICENSE
 
 ## Author
 
-- TikTok: [待填写：你的 TikTok 主页链接]
-- LUT showcase page: [待填写：LUT 展示页链接]
+- Author: 小小西兰花
+- LUT showcase: [https://luts.loc.cc](https://luts.loc.cc)
 
 ## Contributing
 

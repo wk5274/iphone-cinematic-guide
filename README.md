@@ -8,6 +8,38 @@
 
 [English version / 英文版](README_EN.md)
 
+## 完整 LUT 全集免费领取
+
+本仓库的 9 个 LUT 是精选版。完整 LUT 全集（更多场景、更多风格，持续更新）免费分享，任选一个渠道领取：
+
+- **百度网盘**：[https://pan.baidu.com/s/1biNNhLNX-I_f6oAaVjOkqA?pwd=8888](https://pan.baidu.com/s/1biNNhLNX-I_f6oAaVjOkqA?pwd=8888)（提取码 `8888`）
+- **PikPak**：[https://mypikpak.com/s/VOq4QiQsvxYnCIEOGr6PMPhdo2](https://mypikpak.com/s/VOq4QiQsvxYnCIEOGr6PMPhdo2)
+- **LUT 展示页**：[https://luts.loc.cc](https://luts.loc.cc)
+
+同款 LUT 免费分享，领取后导入 Blackmagic Cam 即可监看直出（33 格点）。
+
+## 真实实拍帧对比（Apple Log 2 实拍素材）
+
+下面 3 组是真实 Apple Log 2 实拍视频帧，左边 Log 原片，右边用 ffmpeg 实跑本仓库 LUT。不是模拟帧。
+
+**Portra 400 v2 · 田野公路**
+
+| Apple Log 2 实拍帧 | Portra 400 v2 |
+|---|---|
+| ![田野公路 Log 实拍帧](examples/realframes/real_ricefield_log.jpg) | ![田野公路 Portra v2](examples/realframes/real_ricefield_portra-v2.jpg) |
+
+**Gold 金胶卷 v2 · 列车车厢**
+
+| Apple Log 2 实拍帧 | Gold 金胶卷 v2 |
+|---|---|
+| ![列车 Log 实拍帧](examples/realframes/real_train_log.jpg) | ![列车 Gold v2](examples/realframes/real_train_gold-v2.jpg) |
+
+**橙青大片 TealOrange · 黄昏加油站**
+
+| Apple Log 2 实拍帧 | 橙青大片 |
+|---|---|
+| ![加油站 Log 实拍帧](examples/realframes/real_eneos_log.jpg) | ![加油站 TealOrange](examples/realframes/real_eneos_teal-orange.jpg) |
+
 ## 效果预览：Log 原片 vs 套 LUT 之后
 
 下面 4 组对比，左边是模拟 Apple Log 2 帧（灰、平），右边是套上 LUT 之后的效果。底图是 4 张真实照片（Pexels 免费授权），先按 Apple Log 2 曲线模拟成 Log 帧，再用 ffmpeg 实跑 LUT——不是 iPhone 直出，是用来看 LUT 性格的演示帧，做法见 [examples/README.md](examples/README.md)。
@@ -165,8 +197,8 @@ iphone-cinematic-guide/
 
 ## 适用范围
 
-- **机型**：iPhone 15 Pro / 15 Pro Max 及之后（16 Pro、17 Pro 都行）。非 Pro 机型没有 Log 功能。
-- **拍摄 App**：Blackmagic Cam（推荐，免费、全手动、支持监看 LUT）、系统相机 App（ProRes Log 模式）。
+- **机型**：iPhone 15 Pro / 15 Pro Max 及之后（16 Pro、17 Pro、18 Pro 都行；18 Pro 同为 Apple Log 2 格式，本仓库 LUT 直接可用）。非 Pro 机型没有 Log 功能。
+- **拍摄 App**：Blackmagic Cam 3.3–3.5（推荐，免费、全手动、支持监看 LUT；该版本区间主界面一致，本指南步骤通用）、系统相机 App（ProRes Log 模式）。
 - **剪辑软件**：DaVinci Resolve（免费版就够）、Premiere Pro、Final Cut Pro、DaVinci Resolve for iPad、LumaFusion。
 - **素材**：必须是 Apple Log 2。一代 Apple Log、普通视频、安卓 Log 都不适用。
 
@@ -184,8 +216,8 @@ iphone-cinematic-guide/
 
 ## 作者
 
-- TikTok：[待填写：你的 TikTok 主页链接]
-- LUT 展示页：[待填写：LUT 展示页链接]
+- 作者：小小西兰花
+- LUT 展示页：[https://luts.loc.cc](https://luts.loc.cc)
 
 ## 参与贡献
 

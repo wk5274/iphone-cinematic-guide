@@ -1,5 +1,8 @@
 # 01 · Blackmagic Cam 设置全攻略
 
+
+> 适用版本：Blackmagic Cam 3.3–3.5，主界面一致，本篇步骤通用。机型 iPhone 15 Pro 及之后（含 18 Pro，同为 Apple Log 2）。
+
 结论先说：Blackmagic Cam 里就改 5 个地方——色彩空间选 Apple Log 2、快门角度 180°、帧率按需求锁死、白平衡手动锁、监看 LUT 导进来。改完一次，以后打开就能拍。
 
 ## 机型要求
